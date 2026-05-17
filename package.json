@@ -1,0 +1,33 @@
+{
+  "name": "nexacommerce-api",
+  "version": "1.0.0",
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "nodemon api/index.js",
+    "start": "node api/index.js",
+    "migrate": "node -e \"require('./src/db/migrate.js')\""
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.96.0",
+    "@neondatabase/serverless": "^0.9.0",
+    "@upstash/redis": "^1.28.0",
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.3.1",
+    "helmet": "^7.1.0",
+    "hpp": "^0.2.3",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.1.1",
+    "openai": "^6.38.0",
+    "pgvector": "^0.2.1",
+    "razorpay": "^2.9.2",
+    "winston": "^3.13.0",
+    "xss-clean": "^0.1.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.5",
+    "nodemon": "^3.1.3"
+  }
+}
